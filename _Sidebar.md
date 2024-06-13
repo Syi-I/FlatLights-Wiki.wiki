@@ -4,7 +4,7 @@
 <img src="images/gifs/spectralizer.gif" width="16" alt=""/> [[Blocks | Blocks]]  
 [[images/gifs/prismatic_ingot.gif]] [[Items | Items]]  
 ![](https://github.com/Electroblob77/Wizardry/blob/1.12.2/src/main/resources/assets/ebwizardry/textures/items/spell_book.png) [[Enchantments | Enchantments]]   
-<img src="https://github.com/Syi-I/FlatLights/blob/gear_beta/src/main/resources/assets/flatlights/textures/mob_effect/armor_shred.png" width="16" alt=""> [[Status Effects | Status-Effects]]
+<img src="https://github.com/Syi-I/FlatLights/blob/gear_beta/src/main/resources/assets/flatlights/textures/mob_effect/entangled.png" width="16" alt=""> [[Status Effects | Status-Effects]]
 
 ### Development
 [[images/icons/parchment.png]] [[Changelog|Changelog]]  
