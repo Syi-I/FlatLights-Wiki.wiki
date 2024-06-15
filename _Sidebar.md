@@ -3,7 +3,8 @@
 <img src="images/gifs/spectralizer.gif" width="16" alt=""/> [[Blocks | Blocks]]     
 [[images/gifs/prismatic_ingot.gif]] [[Items | Items]]       
 <img src="images/icons/enchanted_book.gif" width="16" alt=""/> [[Enchantments | Enchantments]]  
-<img src="https://github.com/Syi-I/FlatLights/blob/gear_beta/src/main/resources/assets/flatlights/textures/mob_effect/entangled.png" width="16" alt=""> [[Status Effects | Status-Effects]]
+<img src="https://github.com/Syi-I/FlatLights/blob/gear_beta/src/main/resources/assets/flatlights/textures/mob_effect/entangled.png" width="16" alt=""> [[Status Effects | Status-Effects]]     
+<img src="images/icons/curio.png" width="16" alt=""/> [[Curio Mechanics | Curio-Mechanics]]
 
 ### Development
 <img src="images/icons/paper.png" width="16" alt=""/> [[Changelog | Changelog]]   
