@@ -3,6 +3,23 @@ Flat Lights requires the mod [Curios v4.1.0.0](https://www.curseforge.com/minecr
 ## Overview
 The curios that Flat Lights adds can be found in the loot chests of most generated structures. When first found, curios start off unrolled. When a player uses the curio for the first time it will roll a random [tier](#tiers). While the curios all share the same sprites, the curios' [sets](#sets) are predetermined as they are actually different items. All curios from Flat Lights have a set, [set effect](#set-effects), and tier, and have a certain slot type that they belong to.
 
+## Obtaining
+Every curio has a chance to generate in the chests of basically any generated structure, such as but not limited to basic dungeons, strongholds, or desert temples. The chance of finding any one of the curios is equal, so finding one complete set may be difficult. Each chest has a chance of generating 1-3 curios.
+
+| Total Curios | Drop Chance |
+|:------------:|:-----------:|
+|      1       |     85%     |
+|      2       |     50%     |
+|      3       |     30%     |
+
+There is also an increased chance for more curios generating, depending on the structure and dimension.
+
+|  Location   | Total Drop Chance Increase |
+|:-----------:|:--------------------------:|
+| Strongholds |            10%             |
+|   Nether    |            15%             |
+|     End     |            25%             |
+
 ## Tiers
 The curios from Flat Lights all have a tier which determines the [stat bonus multiplier](#tier-stat-differences) that gets applied to the bonus stats of a curio, and can also sometimes get applied to a curio's set effect depending on the actual effect. The tiers, roll chance, and stat multipliers are as follows:
 
@@ -16,6 +33,9 @@ The curios from Flat Lights all have a tier which determines the [stat bonus mul
 
 ### Tier Stat Differences
 The tier `Stat Multiplier` changes the value of stats that the curio provides as a bonus when worn. As an example, let's say a player has a `Common` tier curio that provides `+4 Armor` and `+6 Max Health`. If the player had an `Epic` tier version of this curio, the stat increase would instead be `+8 Armor` and `+12 Max Health` when worn. This means a player would typically want to wear only their highest tier curios. The drawback to only picking the highest tier curios is that the player may not have a matching curio [set](#sets), which would prevent the player from using any [set effects](#set-effects). The player will thus have a choice between having high raw stat bonuses, or being able to use the powerful set effects that wearing a curio set can provide, unless the player is very lucky and happens to have a matching set of high tier curios.
+
+#### Growth Tier
+The growth tier curios are extremely rare, and have a capped amount of growth that the player can increase progression of. Growth progress is achieved simply by killing any mobs, and more progress is gained depending on the max health of the creature slain. The minimum growth progress gained for killing a mob is 1 point, otherwise progress is equal to `max(round(mob_max_health / 20)), 1)`, or how many times more health the mob has compared to the player's base health.  Increasing the growth progress of growth tier curios will slowly increase the stats of the curio, growing by `0.01 * growthProgress`. By default, the growth of curios is capped to 1000, which usually translates to `+10` stat points per stat compared to the same curio if it was `Legendary` tier. This cap cannot be changed currently. In some cases, the growth progress can also increase the set effect potency or range of the curio. This only makes a difference on the [cube](#light-cubes) curios though, as on the backend only the cube slot holds the functionality of the set effects.
 
 ## Sets
 Every curio from Flat Lights has a set that it is a part of, and this set of curios will have an associated [set effect](#set-effects) that can be triggered when a Light Cube, Light Prism, and Light Sphere of the same set are worn together in the appropriate slots. The Set of the curio is predetermined and cannot be changed through any means.
