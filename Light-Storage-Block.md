@@ -23,4 +23,9 @@ Light storage blocks are created in the [plating machine](Plating-Machine), just
 ## Usage
 There are currently no crafting uses for light storage blocks.
 
+Light storage blocks have 117 inventory slots available for storing items.
+
+[[images/misc/light_storage_ui.png]]  
+*The GUI of an empty light storage block*
+
 Light storage blocks are meant to be used as storage replacements for chests, but can also be used as decoration due to its unique shape. When broken, it will drop all of its contents onto the ground just like a chest would.

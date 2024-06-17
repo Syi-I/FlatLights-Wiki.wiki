@@ -23,8 +23,11 @@ A plating machine is crafted using 2 pistons, 4 white concrete blocks, a [prisma
 ## Usage
 The plating machine is used to craft various other items from Flat Lights, and does not take any form of fuel or power to run. The two slots on the left of the GUI are input slots, and the slot on the right is the output item.
 
-[[images/misc/plating_machine_ui.png]]  
+[[images/misc/plating_machine_ui1.png]]  
 *The GUI of an empty plating machine block*
+
+[[images/misc/plating_machine_ui2.png]]  
+*The GUI of a plating machine block while creating a light storage block*
 
 The plating machine can be used to craft a handful of items:
 - [Light Storage Block](Light-Storage-Block)
