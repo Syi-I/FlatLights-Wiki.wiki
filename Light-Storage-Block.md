@@ -17,6 +17,9 @@ Light storage blocks look like a gray and white cube, sharing textures with gray
 ## Obtaining
 Light storage blocks are created in the [plating machine](Plating-Machine), just requiring a chest and a block of white concrete. This will output a single light storage block. Light storage blocks can also be found in the `Flat Lights` creative tab, or obtained through the `/give` command.
 
+[[images/recipes/light_storage.png]]  
+*The crafting recipe for a light storage block, using the plating machine*
+
 ## Usage
 There are currently no crafting uses for light storage blocks.
 
