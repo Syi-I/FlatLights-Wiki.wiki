@@ -3,7 +3,7 @@
 | Craftable              | Yes                                                                                                                            |
 | Stackable              | Yes, 64                                                                                                                        |
 | Creative Tab           | Flat Lights                                                                                                                    |
-| Block ID               | `flatlights:bread_but_high_quality`                                                                                            |
+| Item ID                | `flatlights:bread_but_high_quality`                                                                                            |
 
 Bread but high quality is a food item that gives 6 times the benefits of normal bread.
 

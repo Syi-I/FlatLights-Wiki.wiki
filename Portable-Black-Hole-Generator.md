@@ -3,7 +3,7 @@
 | Craftable                     | Yes                                                               |
 | Stackable                     | Yes, 64                                                           |
 | Creative Tab                  | Flat Lights                                                       |
-| Block ID                      | `flatlights:portable_blackhole`                                   |
+| Item ID                       | `flatlights:portable_blackhole`                                   |
 
 The portable black hole generator is a projectile item that spawns a black hole on impact.
 

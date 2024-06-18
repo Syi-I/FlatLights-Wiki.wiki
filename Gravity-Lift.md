@@ -3,7 +3,7 @@
 | Craftable    | Yes                                                         |
 | Stackable    | Yes, 64                                                     |
 | Creative Tab | Flat Lights                                                 |
-| Block ID     | `flatlights:gravity_lift`                                   |
+| Item ID      | `flatlights:gravity_lift`                                   |
 
 The gravity lift is a tool that raises the player up a certain number of blocks.
 

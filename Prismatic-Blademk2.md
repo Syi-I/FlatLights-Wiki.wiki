@@ -1,12 +1,9 @@
-Final Sunset
-==============
-
 | Final Sunset | Sword Form: <img src="images/gifs/prismatic_blademk2.gif" height="80" alt=""/> ![]() ![]() Spear Form: <img src="images/gifs/prismatic_blademk2_spear.gif" height="80" alt=""/> |
 |--------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Craftable    | No                                                                                                                                                                              |
 | Stackable    | No                                                                                                                                                                              |
 | Creative Tab | Flat Lights                                                                                                                                                                     |
-| Block ID     | `flatlights:prismatic_blademk2`                                                                                                                                                 |
+| Item ID      | `flatlights:prismatic_blademk2`                                                                                                                                                 |
 
 The Final Sunset is a sword item with various weapon modes.
 
