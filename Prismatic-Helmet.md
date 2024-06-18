@@ -11,21 +11,21 @@ The prismatic helmet is an armor piece.
 The prismatic helmet can be crafted in a [Spectralizer](Spectralizer) using 1 [prismatic helmet core](Prismatic-Helmet-Core), 1 netherite ingot, 2 nether stars, and 2 [prisma nuclei](Prisma-Nucleus). This outputs 1 prismatic helmet. The prismatic helmet can also be found in the `Flat Lights` creative tab, or obtained through the `/give` command.
 
 [[images/recipes/blackout_block.png]]  
-*The crafting recipe for prismatic helmet, using a Spectralizer*
+*The crafting recipe for a prismatic helmet, using a Spectralizer*
 
 ## Usage
-The prismatic helmet is armor that the player can wear, providing protection levels that are higher than the netherite equivalent. Prismatic helmet provide `+5 Armor`, `+5 Armor Toughness`, and `+2.5 Knockback Resistance` when worn in the appropriate slot. Wearing the helmet also provides the `night vision` and `water breathing` effects.
+The prismatic helmet is armor that the player can wear, providing protection levels that are higher than the netherite equivalent. Prismatic helmets provide `+5 Armor`, `+5 Armor Toughness`, and `+2.5 Knockback Resistance` when worn in the appropriate slot. Wearing the helmet also provides the `night vision` and `water breathing` effects.
 
 ### Damage Reduction
 Prismatic armor provides extra damage reduction when the wearer hits a certain threshold of armor points. Once the player has a combined total of armor points above 20 points, or full diamond armor, any armor points above 20 will add +5% damage reduction. The damage calculation looks like this: 
 
-`armor_total = player_armor - 20`   
+`armor_total = player_armor - 20 > 0 ? player_armor - 20 : 0`   
 `reduction_ratio = min(armor_total * 0.05, config_reduction_cap)`   
 `new_dmg = base_dmg * (1 - reduction_ratio)`
 
 Wearing a full set of prismatic armor will provide 30 armor points, so 10 extra points above diamond armor. The player does not have to wear a full set of prismatic armor for the damage reduction to work, any combination of armor that provides more than 20 points of armor can be used, meaning players can reach high amounts of reduction. This reduction has a limited amount that can accumulate though, shown in the armor pieces' tool tips, and by default is set to 25% extra damage reduction. This can be set from 0-100% in the config options to balance the effect as needed. While players only need to wear a single piece of prismatic armor to trigger the damage reduction effect, there is also a config option to enable 'multilayered reduction', which applies the reduction effect once per piece of prismatic armor worn instead of just one single time. For example, if a player is wearing a full set of prismatic armor, the damage calculation seen above will be performed 4 times in a row. The damage calculation would then look like this:
 
-`armor_total = player_armor - 20`   
+`armor_total = player_armor - 20 > 0 ? player_armor - 20 : 0`   
 `reduction_ratio = min(armor_total * 0.05, config_reduction_cap)`   
 `first_reduction = base_dmg * (1 - reduction_ratio)`    
 `second_reduction = first_reduction * (1 - reduction_ratio)`     
