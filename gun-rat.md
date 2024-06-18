@@ -1,3 +1,6 @@
+no
+==============
+
 | no           | <img src="https://github.com/Syi-I/FlatLights/blob/gear_beta/src/main/resources/assets/flatlights/textures/item/gun_rat.png" width="32" alt=""/> |
 |--------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
 | Craftable    | No                                                                                                                                               |

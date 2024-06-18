@@ -1,3 +1,6 @@
+Final Sunset
+==============
+
 | Final Sunset | Sword Form: <img src="images/gifs/prismatic_blademk2.gif" height="80" alt=""/> ![]() ![]() Spear Form: <img src="images/gifs/prismatic_blademk2_spear.gif" height="80" alt=""/> |
 |--------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Craftable    | No                                                                                                                                                                              |
