@@ -7,6 +7,9 @@
 
 The prismatic boots are an armor piece.
 
+## Appearance
+The prismatic boots are an off-white color with yellow and blue highlights around the bottom. The soles of the boots have gray accents.
+
 ## Obtaining
 Prismatic boots can be crafted in a [Spectralizer](Spectralizer) using 1 [prismatic boots core](Prismatic-Boots-Core), 1 netherite ingot, 2 nether stars, and 2 [prisma nuclei](Prisma-Nucleus). This outputs 1 set of prismatic boots. Prismatic boots can also be found in the `Flat Lights` creative tab, or obtained through the `/give` command.
 
@@ -36,5 +39,7 @@ This is significantly more potent protection, but could be balanced around havin
 
 ### Set Effect
 Wearing a full set of prismatic armor gives the wearer the `saturation` effect while worn.
+
+The prismatic boots can be enchanted via an enchanting table, or by combining it with enchanted books in an anvil. It is unbreakable, so it cannot be repaired in an anvil.
 
 There are no crafting uses for prismatic boots.
