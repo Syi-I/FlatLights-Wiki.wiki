@@ -8,7 +8,7 @@ This is a list of all the damage sources that Flat Lights adds.
 | Quantum       | Yes              | No                 | No                     | Yes                      | No              | No             | No               | No                   | No                  |
 
 _**Direct Damage:** Applied directly by the attacker, attacker is the direct source of damage.     
-**Indirect Damage:** Applied from some projectile, spawned entity, potion effect, etc., will eventually lead back to the player attacker as the source of damage and counts for player kills._
+**Indirect Damage:** Applied from some projectile, spawned entity, potion effect, etc., will eventually lead back to the original cause as the source of damage and counts for player kills if the original source was a player's action._
 
 ## Bleed
 Applied through the [Bleeding Edge](Bleeding-Edge) enchantment's [`Bleed`](Bleed) effect, it causes indirect damage to the affected entity.
