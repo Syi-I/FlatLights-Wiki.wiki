@@ -50,6 +50,9 @@ Every curio from Flat Lights has a set effect, which can be triggered when a pla
 ## Slot Types
 Curios that are added by Flat Lights are categorized into three custom added slot types: Light Cubes, Light Prisms, and Light Spheres. The player will get one of each slot type by default, and curios are balanced around this number of slots. Functionality of the [set effect](#set-effects) also depends on this number of slots, and only the first curio found in each slot type will count towards the various bonuses that can be acquired. Keep this in mind before deciding to add more of these slot types.
 
+[[images/screenshots/curio_slots.png]]      
+_The added curio slot types, from top to bottom: Light Cube, Light Prism, Light Sphere_
+
 ### Light Cubes
 Light Cubes generally give stat buffs for a player's movement and survivability in some way, shape, or form. Usually, you will find stat increases for armor, armor toughness, or max health. On occasion, they can also give stat buffs for movement speed or swim speed. 
 
