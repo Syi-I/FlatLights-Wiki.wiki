@@ -1,13 +1,13 @@
-| Hue Shifted Flat Light Blocks | [[images/misc/crystal_blocks.png]] |
-|-------------------------------|------------------------------------|
-| Craftable                     | Yes                                |
-| Stackable                     | Yes, 64                            |
-| Creative Tab                  | Flat Lights                        |
-| Harvest Tool                  | Any                                |
-| Blast Resistance              | 100000000                          |
-| Drops                         | Itself                             |
-| Light Level                   | 15                                 |
-| Block ID                      | `flatlights:<color>_flatblock`     |
+| Hue Shifted Flat Light Blocks | <img src="images/misc/flat_block_hues.png" width="256" alt=""/> |
+|-------------------------------|-----------------------------------------------------------------|
+| Craftable                     | Yes                                                             |
+| Stackable                     | Yes, 64                                                         |
+| Creative Tab                  | Flat Lights                                                     |
+| Harvest Tool                  | Any                                                             |
+| Blast Resistance              | 100000000                                                       |
+| Drops                         | Itself                                                          |
+| Light Level                   | 15                                                              |
+| Block ID                      | `flatlights:<color>_flatblock`                                  |
 
 _Note: A list of colors can be found [here](Colors)._
 
