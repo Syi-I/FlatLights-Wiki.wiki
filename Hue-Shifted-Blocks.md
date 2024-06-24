@@ -19,31 +19,40 @@ _Hue shifted flat light blocks of various colors_
 ## Appearance
 These hue shifted blocks look the same as their regular, vanilla dye colored counterparts. They have entirely flat textures, with no borders or noise, which gives the blocks a seamless look when used together. Hue shifted flat light blocks emit the same light level as glowstone blocks and redstone lamps. Hue shifted flat light blocks also make use of a model that has no shading, giving them an interesting visual effect.     
 
-<img src="images/misc/flat_block_hues.png" width="256" alt=""/>      
+<img src="images/misc/flat_block_hues.png" width="256" alt=""/>   
+
 _Hue shifted flat light blocks_
 
-<img src="images/misc/panels_hues.png" width="256" alt=""/>     
+<img src="images/misc/panels_hues.png" width="256" alt=""/> 
+
 _Hue shifted panels_
 
-<img src="images/misc/pillars_hues.png" width="256" alt=""/>    
+<img src="images/misc/pillars_hues.png" width="256" alt=""/>
+
 _Hue shifted pillars_
 
-<img src="images/misc/horizontal_edge_hues.png" width="256" alt=""/>        
+<img src="images/misc/horizontal_edge_hues.png" width="256" alt=""/>  
+
 _Hue shifted horizontal edge lights_
 
-<img src="images/misc/vertical_edge_hues.png" width="256" alt=""/>      
+<img src="images/misc/vertical_edge_hues.png" width="256" alt=""/>     
+
 _Hue shifted vertical edge lights_
 
 <img src="images/misc/hexblock_hues.png" width="256" alt=""/>   
+
 _Hue shifted hex light blocks_
 
-<img src="images/misc/large_hexblock_hues.png" width="256" alt=""/>     
+<img src="images/misc/large_hexblock_hues.png" width="256" alt=""/>   
+
 _Hue shifted large hex light blocks_
 
 <img src="images/misc/tiles_hues.png" width="256" alt=""/>      
+
 _Hue shifted tile light blocks_
 
-<img src="images/misc/large_tiles_hues.png" width="256" alt=""/>    
+<img src="images/misc/large_tiles_hues.png" width="256" alt=""/>   
+
 _Hue shifted large tile light blocks_
 
 ## Obtaining
