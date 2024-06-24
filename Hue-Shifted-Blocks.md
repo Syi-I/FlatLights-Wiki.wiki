@@ -17,7 +17,34 @@ The hue shifted variants of the various flat light blocks are identical in funct
 _Hue shifted flat light blocks of various colors_
 
 ## Appearance
-These hue shifted blocks look the same as their regular, vanilla dye colored counterparts. They have entirely flat textures, with no borders or noise, which gives the blocks a seamless look when used together. Hue shifted flat light blocks emit the same light level as glowstone blocks and redstone lamps. Hue shifted flat light blocks also make use of a model that has no shading, giving them an interesting visual effect.
+These hue shifted blocks look the same as their regular, vanilla dye colored counterparts. They have entirely flat textures, with no borders or noise, which gives the blocks a seamless look when used together. Hue shifted flat light blocks emit the same light level as glowstone blocks and redstone lamps. Hue shifted flat light blocks also make use of a model that has no shading, giving them an interesting visual effect.     
+
+<img src="images/misc/flat_block_hues.png" width="256" alt=""/>      
+_Hue shifted flat light blocks_
+
+<img src="images/misc/panels_hues.png" width="256" alt=""/>     
+_Hue shifted panels_
+
+<img src="images/misc/pillars_hues.png" width="256" alt=""/>    
+_Hue shifted pillars_
+
+<img src="images/misc/horizontal_edge_hues.png" width="256" alt=""/>        
+_Hue shifted horizontal edge lights_
+
+<img src="images/misc/vertical_edge_hues.png" width="256" alt=""/>      
+_Hue shifted vertical edge lights_
+
+<img src="images/misc/hexblock_hues.png" width="256" alt=""/>   
+_Hue shifted hex light blocks_
+
+<img src="images/misc/large_hexblock_hues.png" width="256" alt=""/>     
+_Hue shifted large hex light blocks_
+
+<img src="images/misc/tiles_hues.png" width="256" alt=""/>      
+_Hue shifted tile light blocks_
+
+<img src="images/misc/large_tiles_hues.png" width="256" alt=""/>    
+_Hue shifted large tile light blocks_
 
 ## Obtaining
 Hue shifted blocks can be crafted using 8 of a single color of flat light block, and a [hue shifting vial](Hue-Shifting-Vial). This outputs 8 of the corresponding hue shifted flat light block. Hue shifted blocks can also be found in the `Flat Lights` creative tab, or obtained through the `/give` command.
