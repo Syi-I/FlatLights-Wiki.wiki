@@ -1,4 +1,5 @@
 Flat Lights requires the mod [Curios](https://www.curseforge.com/minecraft/mc-mods/curios) to be installed.
+
 NOTE: The 1.16.5 version of Flat Lights requires [Curios v4.1.0.0](https://www.curseforge.com/minecraft/mc-mods/curios/files/4419403) or above to be installed.
 
 ## Overview
