@@ -16,6 +16,6 @@ Regenerating dye vials can be crafted shapelessly with 1 of any dye color of cho
 *The crafting recipe for a lime regenerating dye vial*
 
 ## Usage
-Reusable dyes are crafting ingredients that can be used like regular vanilla dyes. They are not consumed when crafting, similarly to buckets with fluids leaving the bucket behind when used.
+Regenerating dye vials are crafting ingredients that can be used like regular vanilla dyes. They are not consumed when crafting, similarly to buckets with fluids leaving the bucket behind when used.
 
 The regenerating dye vials are also tagged as their corresponding forge dye colors and can thus be used to craft in place of normal dyes for most things.
