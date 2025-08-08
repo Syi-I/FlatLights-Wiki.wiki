@@ -6,6 +6,7 @@ This is a list of all the enchantments that Flat Lights adds.
 - <img src="images/icons/enchanted_book.gif" width="16" alt=""/> [[Bonesaw | Bonesaw]]
 - <img src="images/icons/enchanted_book.gif" width="16" alt=""/> [[Curse of Lifted Pickup Truck | Curse-of-Lifted-Pickup-Truck]]
 - <img src="images/icons/enchanted_book.gif" width="16" alt=""/> [[Flash of Brilliance | Flash-of-Brilliance]]
+- <img src="images/icons/enchanted_book.gif" width="16" alt=""/> [[Fragmentation | Fragmentation]]
 - <img src="images/icons/enchanted_book.gif" width="16" alt=""/> [[Lethality | Lethality]]
 - <img src="images/icons/enchanted_book.gif" width="16" alt=""/> [[Neutralizer | Neutralizer]]
 - <img src="images/icons/enchanted_book.gif" width="16" alt=""/> [[Pulsing Arrows | Pulsing-Arrows]]

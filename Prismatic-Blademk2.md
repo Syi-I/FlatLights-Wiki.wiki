@@ -11,7 +11,7 @@ The Final Sunset is a sword item with various weapon modes.
 The Final Sunset can be found in the `Flat Lights` creative tab, or obtained through the `/give` command. It is a creative-only item and is not meant to be used.
 
 ## Usage
-The Final Sunset is a creative-only item. It has 4 weapon modes which can be cycled through by sneaking and right-clicking at the same time, which are `Deactivated`, `Annihilation`, `Soul Sword`, and `Spear`. Each mode has a unique function.
+The Final Sunset is a creative-only item. It has 4 weapon modes which can be cycled through via keybind, which are `Deactivated`, `Annihilation`, `Soul Sword`, and `Spear`. Each mode has a unique function.
 
 | Mode         | Description                                                                                  |
 |:-------------|:---------------------------------------------------------------------------------------------|
