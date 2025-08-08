@@ -16,6 +16,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 - Tweaked name scheme of Reusable Dyes to Regenerating Dye Vials
 - Loot tables now only target vanilla structures, but do also include mineshafts as opposed to before which attempted to target all chest-like containers (but often bugged out when involving other mods)
 - Wording for some enchantment descriptions should now be more clear
+- Lowered chance of finding Motivational Chairs in generated loot from 40% -> 30%
 
 ### Fixed
 - Null pointer and empty map return value crashes stemming from some curio related functions
